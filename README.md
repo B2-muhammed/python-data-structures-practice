@@ -1,5 +1,6 @@
 # python-data-structures-practice
-Python code, runnable at pythoncompiler.io
+
+Python code, runnable at [pythoncompiler.io](https://pythoncompiler.io)
 
 <!-- pythoncompiler:files -->
 ## Run these files in your browser
@@ -102,6 +103,8 @@ Five Python list exercises have been implemented and executed successfully.
 | 04 | Calculate List Statistics | ✅ Completed |
 | 05 | Flatten a Nested List | ✅ Completed |
 
+> The five exercises above are my own implementations in `notebook.ipynb`. My tracked progress on pythoncompiler.io is separate and shown in the badge at the bottom of this README.
+
 ### Exercise 01: Cubes of Odd Numbers
 
 ```python
@@ -135,6 +138,8 @@ def remove_duplicates(items):
     return unique
 ```
 
+> **Note:** This is an O(n²) approach suitable for learning. For larger inputs, `list(dict.fromkeys(items))` preserves order and runs in O(n).
+
 ### Exercise 03: Find Maximum and Minimum
 
 ```python
@@ -152,10 +157,12 @@ def calculate_statistics(numbers):
     if not numbers:
         raise ValueError("The list cannot be empty.")
 
+    total = sum(numbers)
+
     return {
         "count": len(numbers),
-        "total": sum(numbers),
-        "average": sum(numbers) / len(numbers),
+        "total": total,
+        "average": total / len(numbers),
         "minimum": min(numbers),
         "maximum": max(numbers)
     }
@@ -206,7 +213,7 @@ python-data-structures-practice/
     └── __init__.py
 ```
 
-**Note:** The separate Python modules were created in the browser-based development environment. They will be added to GitHub in a future update.
+> ⚠️ **Note:** The separate Python modules were created in the browser-based development environment. They will be added to GitHub in a future update.
 
 ---
 
@@ -214,7 +221,7 @@ python-data-structures-practice/
 
 ### Option 1: Run Online
 
-Use the **Run in Python Compiler** button at the top of this README to open the notebook directly in your browser.
+Use the **Run in Python Compiler** badge at the top of this README to open the notebook directly in your browser.
 
 No local Python installation is required.
 
@@ -301,8 +308,11 @@ The project emphasises practical experimentation, critical thinking and understa
 
 **Bilal Abdulkadir Muhammed**
 
-MSc Artificial Intelligence Student  
-University of the West of England (UWE Bristol)
+IT Support Specialist | Data Analyst | MSc Artificial Intelligence Student
+
+University of the West of England (UWE Bristol) · Adama, Ethiopia
+
+**Links:** [GitHub](https://github.com/B2-muhammed) · [LinkedIn](https://www.linkedin.com/in/bilalabdulkadirmuhammed) · [bilalabdulkadirmuhammed.link](https://bilalabdulkadirmuhammed.link) · [pythoncompiler.io profile](https://pythoncompiler.io/u/bilalmuhammed/)
 
 **Areas of Interest:**
 
@@ -326,3 +336,5 @@ The long-term objective is to develop a structured Python learning portfolio tha
 ---
 
 ⭐ If you find this project useful, consider starring the repository.
+
+[![Python progress on pythoncompiler.io](https://pythoncompiler.io/api/card/bilalmuhammed.svg)](https://pythoncompiler.io/u/bilalmuhammed/)
